@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product>
+        <id>1</id>
+        <name>Laptop</name>
+        <category>Electronics</category>
+        <price>50000</price>
+    </product>
+
+    <product>
+        <id>2</id>
+        <name>Mouse</name>
+        <category>Accessories</category>
+        <price>800</price>
+    </product>
+
+    <product>
+        <id>3</id>
+        <name>Keyboard</name>
+        <category>Accessories</category>
+        <price>1500</price>
+    </product>
+</products>
